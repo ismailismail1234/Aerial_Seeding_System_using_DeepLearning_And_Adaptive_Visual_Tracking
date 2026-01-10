@@ -67,6 +67,8 @@ The seed dynamics are modeled using Newton’s second law in 3D, accounting for:
 MATLAB scripts handle numerical simulation, while Simulink performs real-time control
 and visual tracking integration.
 
+Simulation videos:-
+https://drive.google.com/drive/folders/1wsJOwCV9iG-6XBHPC1gruYBH2_GaNnI_?usp=drive_link
 ---
 
 ## 📦 Data & Parameters
