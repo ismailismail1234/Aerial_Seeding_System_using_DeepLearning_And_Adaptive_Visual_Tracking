@@ -51,7 +51,7 @@ main
 
 4. For Simulink models, open:
 ```matlab
-open_system('simulink/seed_tracking.slx')
+open_system('Seed_Falling_And_Traking_vr3d.slx')
 ```
 
 ---
