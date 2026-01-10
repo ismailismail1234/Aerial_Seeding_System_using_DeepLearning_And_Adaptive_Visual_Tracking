@@ -17,15 +17,15 @@ params = loadParameters();
 thc=[];
 %% ===================== LOAD MODELS =====================
 % YOLOX detector (trees & seeds)
-data = load('C:\Users\Lenovo\Desktop\Aerial_Seeding_System\trainedDetector.mat');% contains trainedDetector
+data = load('models/detection/trainedDetector.mat');% contains trainedDetector
 detector = data.trainedDetector;   
     
 
 % Soil classification CNN
-load('C:\Users\Lenovo\Desktop\Aerial_Seeding_System\soil_detect_model.mat');   % contains trainedNet
+load('models/soil/soil_detect_model.mat');   % contains trainedNet
 
 % ML correction model
-load('C:\Users\Lenovo\Desktop\Aerial_Seeding_System\linear_model.mat');       % contains trainedModel1
+load('models/Ml_control/linear_model.mat');       % contains trainedModel1
 
 %% ===================== BACKGROUND IMAGES =====================
 backgroundFolder = 'C:\Users\Lenovo\Desktop\Desktop\DRONE\back';
