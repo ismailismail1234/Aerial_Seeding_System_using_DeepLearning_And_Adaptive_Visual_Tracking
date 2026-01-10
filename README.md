@@ -111,6 +111,6 @@ MIT License
 
 ## 📫 Contact
 
-Ismail Ibrahim Adam  
-Email: your_email@example.com  
-LinkedIn: https://linkedin.com/in/yourprofile
+Ismail Ismail Ibrahim Adam  
+Email: ismailpanzer@yahoo.com  
+LinkedIn: https://linkedin.com/in/ismail-adam-44b4611a8
