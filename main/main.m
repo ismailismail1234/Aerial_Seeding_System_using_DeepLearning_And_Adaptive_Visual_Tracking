@@ -13,6 +13,7 @@ close all;
 soil_types = [];
 
 %% ===================== LOAD PARAMETERS =====================
+addpath(genpath('config'))
 params = loadParameters();
 thc=[];
 %% ===================== LOAD MODELS =====================
@@ -37,10 +38,11 @@ d_e_x = [];
 soil_types = [];
 tree_count_all = [];
 
+%q = number of seeding batches 
 %% ===================== MAIN LOOP =====================
-for k = 1:5
+for k = 1:q
 
-    fprintf('\n--- Iteration %d ---\n', k);
+    fprintf('\n--- Seeding batch %d ---\n', k);
 
     %% -------- Load random background --------
     bgIdx = randi(length(backgroundFiles));
